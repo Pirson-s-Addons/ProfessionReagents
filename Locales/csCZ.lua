@@ -51,3 +51,10 @@ L["TT_DE_ALWAYS"] = "Ve výchozím stavu se výsledky ukazují jen postavám, kt
 L["TT_DE_PRICE"] = "S nainstalovaným Auctionatorem: průměrná aukční hodnota toho, co rozčarování dá."
 L["TT_DE_SOURCES"] = "Na prachu, esencích a úlomcích: jaké kvality a úrovně předmětů je dávají při rozčarování."
 L["TT_GATHER_ENABLE"] = "Když najedeš na žílu rudy nebo bylinu: co může dát a šance každého předmětu. S GatherRadar funguje ve všech jazycích hry; bez něj jen v angličtině."
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Lišta sesílání"
+L["CAST_TIME"] = "Zobrazovat čas výroby na liště sesílání"
+L["TT_CAST_TIME"] = "Během výroby: nad lištou sesílání zbývající čas aktuálního předmětu a jak dlouho trvá, a s Create All celkový zbývající čas."
+L["CAST_TOTAL"] = "Celkem: %s (zbývá %d)"
+L["SECONDS"] = "%s s"

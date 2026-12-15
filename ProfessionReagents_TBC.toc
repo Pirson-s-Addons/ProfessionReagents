@@ -1,6 +1,6 @@
 ## Interface: 20400, 20501, 20502, 20503, 20504, 20505, 20506
 ## Author: Pirson
-## Version: 1.03
+## Version: 1.04
 ## IconTexture: Interface\AddOns\ProfessionReagents\img\logo_pr
 ## Title: |cffd597ffProfessionReagents|r
 
@@ -136,5 +136,6 @@ Data/TBC/Prospecting.lua
 Data/TBC/Skinning.lua
 Core/ProfessionReagents.lua
 Core/Extras.lua
+Core/CastBar.lua
 UI/About.lua
 UI/Options.lua

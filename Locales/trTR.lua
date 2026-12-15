@@ -51,3 +51,10 @@ L["TT_DE_ALWAYS"] = "Varsayılan olarak sonuçlar yalnızca Enchanting bilen kar
 L["TT_DE_PRICE"] = "Auctionator kuruluysa: büyü bozmadan çıkanların ortalama müzayede değeri."
 L["TT_DE_SOURCES"] = "Toz, öz ve kırıklarda: büyü bozulunca bunları veren eşya kaliteleri ve seviyeleri."
 L["TT_GATHER_ENABLE"] = "Bir maden damarının veya bitkinin üzerine gelince: neler verebileceği ve her eşyanın şansı. GatherRadar ile her oyun dilinde çalışır; o olmadan yalnızca İngilizcede."
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Büyü çubuğu"
+L["CAST_TIME"] = "Üretim süresini büyü çubuğunda göster"
+L["TT_CAST_TIME"] = "Üretim sırasında: büyü çubuğunun üstünde mevcut eşyanın kalan süresi ve ne kadar sürdüğü, Create All ile de toplam kalan süre."
+L["CAST_TOTAL"] = "Toplam: %s (%d kaldı)"
+L["SECONDS"] = "%s sn"

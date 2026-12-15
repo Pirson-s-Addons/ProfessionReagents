@@ -51,3 +51,10 @@ L["QUALITY_3"] = "Raro"
 L["QUALITY_4"] = "Epico"
 L["ARMOR"] = "armatura"
 L["WEAPONS"] = "armi"
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Barra di lancio"
+L["CAST_TIME"] = "Mostra il tempo di creazione sulla barra di lancio"
+L["TT_CAST_TIME"] = "Mentre crei: sopra la barra di lancio, il tempo rimanente dell'oggetto attuale e quanto dura, e con Crea tutto il tempo totale rimanente."
+L["CAST_TOTAL"] = "Totale: %s (ne restano %d)"
+L["SECONDS"] = "%s s"

@@ -51,3 +51,10 @@ L["TT_DE_ALWAYS"] = "기본적으로 마력 추출 결과는 마법부여를 아
 L["TT_DE_PRICE"] = "Auctionator가 설치되어 있으면, 마력 추출로 얻는 것의 평균 경매장 가치."
 L["TT_DE_SOURCES"] = "가루, 정수, 파편에서: 마력 추출 시 이를 주는 아이템 등급과 레벨."
 L["TT_GATHER_ENABLE"] = "광맥이나 약초에 마우스를 올리면: 얻을 수 있는 것과 각 아이템의 확률. GatherRadar가 있으면 모든 언어에서, 없으면 영어에서만 작동합니다."
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "시전 바"
+L["CAST_TIME"] = "시전 바에 제작 시간 표시"
+L["TT_CAST_TIME"] = "제작 중: 시전 바 위에 현재 아이템의 남은 시간과 제작 시간을, 모두 제작 시에는 전체 남은 시간을 표시합니다."
+L["CAST_TOTAL"] = "총: %s (%d개 남음)"
+L["SECONDS"] = "%s초"

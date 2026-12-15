@@ -51,3 +51,10 @@ L["TT_DE_ALWAYS"] = "Mặc định kết quả chỉ hiện trên nhân vật bi
 L["TT_DE_PRICE"] = "Khi có Auctionator: giá trị đấu giá trung bình của thứ nhận được khi phân giải."
 L["TT_DE_SOURCES"] = "Trên bụi, tinh chất và mảnh vỡ: phẩm chất và cấp vật phẩm cho ra chúng khi phân giải."
 L["TT_GATHER_ENABLE"] = "Khi rê chuột lên mạch quặng hoặc thảo dược: những gì có thể nhận và tỉ lệ của từng vật phẩm. Có GatherRadar thì chạy mọi ngôn ngữ; không có thì chỉ tiếng Anh."
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Thanh thi triển"
+L["CAST_TIME"] = "Hiện thời gian chế tạo trên thanh thi triển"
+L["TT_CAST_TIME"] = "Khi chế tạo: phía trên thanh thi triển là thời gian còn lại của vật phẩm hiện tại và thời gian chế tạo, và với Create All là tổng thời gian còn lại."
+L["CAST_TOTAL"] = "Tổng: %s (còn %d)"
+L["SECONDS"] = "%s giây"

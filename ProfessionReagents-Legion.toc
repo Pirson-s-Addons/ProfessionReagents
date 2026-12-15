@@ -1,6 +1,6 @@
 ## Interface: 70300
 ## Author: Pirson
-## Version: 1.03
+## Version: 1.04
 ## Title: |TInterface\AddOns\ProfessionReagents\img\logo_pr:16:16|t |cffd597ffProfessionReagents|r
 
 # https://warcraft.wiki.gg/wiki/Addon_Categories
@@ -128,5 +128,6 @@ Locales/viVN.lua
 Locales/csCZ.lua
 Data/Legion/Reagents.lua
 Core/ProfessionReagents.lua
+Core/CastBar.lua
 UI/About.lua
 UI/Options.lua

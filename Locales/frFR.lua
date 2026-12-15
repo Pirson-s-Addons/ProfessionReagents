@@ -51,3 +51,10 @@ L["QUALITY_3"] = "Rare"
 L["QUALITY_4"] = "Épique"
 L["ARMOR"] = "armure"
 L["WEAPONS"] = "armes"
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Barre d'incantation"
+L["CAST_TIME"] = "Afficher le temps de fabrication sur la barre d'incantation"
+L["TT_CAST_TIME"] = "Pendant la fabrication : au-dessus de la barre d'incantation, le temps restant de l'objet en cours et sa durée, et avec Tout créer, le temps total restant."
+L["CAST_TOTAL"] = "Total : %s (%d restants)"
+L["SECONDS"] = "%s s"

@@ -1,6 +1,6 @@
 ## Interface: 11500, 11501, 11502, 11503, 11504, 11505, 11506, 11507, 11508, 11509
 ## Author: Pirson
-## Version: 1.03
+## Version: 1.04
 ## IconTexture: Interface\AddOns\ProfessionReagents\img\logo_pr
 ## Title: |cffd597ffProfessionReagents|r
 
@@ -135,5 +135,6 @@ Data/Vanilla/Mining.lua
 Data/Vanilla/Skinning.lua
 Core/ProfessionReagents.lua
 Core/Extras.lua
+Core/CastBar.lua
 UI/About.lua
 UI/Options.lua

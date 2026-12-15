@@ -51,3 +51,10 @@ L["TT_DE_ALWAYS"] = "Domyślnie wyniki odczarowania widzą tylko postacie znają
 L["TT_DE_PRICE"] = "Z Auctionatorem: średnia wartość na aukcji tego, co daje odczarowanie przedmiotu."
 L["TT_DE_SOURCES"] = "Na pyłach, esencjach i odłamkach: jakie jakości i poziomy przedmiotów je dają po odczarowaniu."
 L["TT_GATHER_ENABLE"] = "Po najechaniu na żyłę rudy lub zioło: co może dać i z jaką szansą. Z GatherRadar działa w każdym języku gry; bez niego tylko po angielsku."
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Pasek rzucania"
+L["CAST_TIME"] = "Pokazuj czas wytwarzania na pasku rzucania"
+L["TT_CAST_TIME"] = "Podczas wytwarzania: nad paskiem rzucania pozostały czas bieżącego przedmiotu i jego czas trwania, a przy Create All łączny pozostały czas."
+L["CAST_TOTAL"] = "Razem: %s (zostało %d)"
+L["SECONDS"] = "%s s"

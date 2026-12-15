@@ -20,6 +20,7 @@ addon.defaults = {
     disenchantSources = true, -- en un material: de que objetos sale
     disenchantPrice = true, -- valor medio con Auctionator
     gather = true,          -- en menas y plantas: que puede salir
+    castTime = true,        -- Core/CastBar.lua: tiempo de fabricacion en la barra de lanzamiento
 }
 
 -- Linea raiz de cada profesion -> su hechizo, que da el nombre ya traducido

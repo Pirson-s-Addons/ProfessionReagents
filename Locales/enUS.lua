@@ -53,3 +53,10 @@ L["WEAPONS"] = "weapons"
 L["QUALITY_2"] = "Uncommon"
 L["QUALITY_3"] = "Rare"
 L["QUALITY_4"] = "Epic"
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Casting Bar"
+L["CAST_TIME"] = "Show crafting time on the casting bar"
+L["TT_CAST_TIME"] = "While you craft: above the casting bar, the time left of the current item and how long it takes, and with Create All the total time left for all of them."
+L["CAST_TOTAL"] = "Total: %s (%d left)"
+L["SECONDS"] = "%s s"

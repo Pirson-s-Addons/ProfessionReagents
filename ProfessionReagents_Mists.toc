@@ -1,6 +1,6 @@
 ## Interface: 50400, 50500, 50501, 50502, 50503, 50504, 50505
 ## Author: Pirson
-## Version: 1.03
+## Version: 1.04
 ## IconTexture: Interface\AddOns\ProfessionReagents\img\logo_pr
 ## Title: |cffd597ffProfessionReagents|r
 
@@ -137,5 +137,6 @@ Data/Mists/Prospecting.lua
 Data/Mists/Skinning.lua
 Core/ProfessionReagents.lua
 Core/Extras.lua
+Core/CastBar.lua
 UI/About.lua
 UI/Options.lua

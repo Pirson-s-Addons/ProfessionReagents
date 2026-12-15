@@ -101,6 +101,14 @@ local function CreateOptions()
         y = y - 40 - 5 * 30
     end
 
+    -- Barra de lanzamiento (Core/CastBar.lua)
+    Separator(panel, y)
+    local h3 = panel:CreateFontString(nil, "ARTWORK", "GameFontNormal")
+    h3:SetPoint("TOPLEFT", MARGIN_X, y - 16)
+    h3:SetText(HEADER .. L["CASTBAR_HEADER"] .. "|r")
+    checks[#checks + 1] = Check(panel, "ProfessionReagentsCastTimeCB", MARGIN_X, y - 40, L["CAST_TIME"], L["TT_CAST_TIME"], "castTime")
+    y = y - 40 - 40
+
     Separator(panel, y)
 
     local reset = CreateFrame("Button", nil, panel, "UIPanelButtonTemplate")

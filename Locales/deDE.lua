@@ -51,3 +51,10 @@ L["QUALITY_3"] = "Rar"
 L["QUALITY_4"] = "Episch"
 L["ARMOR"] = "Rüstung"
 L["WEAPONS"] = "Waffen"
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Zauberleiste"
+L["CAST_TIME"] = "Herstellungszeit auf der Zauberleiste anzeigen"
+L["TT_CAST_TIME"] = "Beim Herstellen: über der Zauberleiste die Restzeit des aktuellen Gegenstands und seine Dauer, und mit „Alle herstellen“ die gesamte verbleibende Zeit."
+L["CAST_TOTAL"] = "Gesamt: %s (noch %d)"
+L["SECONDS"] = "%s s"

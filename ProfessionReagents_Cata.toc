@@ -1,6 +1,6 @@
 ## Interface: 40300, 40400, 40401, 40402
 ## Author: Pirson
-## Version: 1.03
+## Version: 1.04
 ## IconTexture: Interface\AddOns\ProfessionReagents\img\logo_pr
 ## Title: |cffd597ffProfessionReagents|r
 
@@ -137,5 +137,6 @@ Data/Cata/Prospecting.lua
 Data/Cata/Skinning.lua
 Core/ProfessionReagents.lua
 Core/Extras.lua
+Core/CastBar.lua
 UI/About.lua
 UI/Options.lua

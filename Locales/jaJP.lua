@@ -51,3 +51,10 @@ L["TT_DE_ALWAYS"] = "初期設定では、分解結果はエンチャントを�
 L["TT_DE_PRICE"] = "Auctionator がある場合、分解で得られるものの平均オークション価格。"
 L["TT_DE_SOURCES"] = "粉・エッセンス・欠片に：分解でそれを得られるアイテムの品質とレベル。"
 L["TT_GATHER_ENABLE"] = "鉱脈や草にカーソルを合わせると：得られるものと各アイテムの確率。GatherRadar があれば全言語で、なければ英語のみで動作します。"
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "詠唱バー"
+L["CAST_TIME"] = "詠唱バーに製作時間を表示"
+L["TT_CAST_TIME"] = "製作中：詠唱バーの上に現在のアイテムの残り時間と所要時間を、Create All では全体の残り時間を表示します。"
+L["CAST_TOTAL"] = "合計：%s（残り %d）"
+L["SECONDS"] = "%s秒"

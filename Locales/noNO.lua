@@ -51,3 +51,10 @@ L["TT_DE_ALWAYS"] = "Som standard vises resultatene bare på karakterer som kan 
 L["TT_DE_PRICE"] = "Med Auctionator installert: gjennomsnittlig auksjonsverdi av det du får."
 L["TT_DE_SOURCES"] = "På støv, essenser og skår: hvilke gjenstandskvaliteter og nivåer som gir dem."
 L["TT_GATHER_ENABLE"] = "Når du holder over en malmåre eller en urt: hva den kan gi og sjansen for hver gjenstand. Med GatherRadar virker det på alle språk; uten, bare på engelsk."
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "Kastelinje"
+L["CAST_TIME"] = "Vis produksjonstid på kastelinjen"
+L["TT_CAST_TIME"] = "Mens du lager: over kastelinjen gjenstående tid for gjeldende gjenstand og hvor lang tid den tar, og med Create All den totale gjenstående tiden."
+L["CAST_TOTAL"] = "Totalt: %s (%d igjen)"
+L["SECONDS"] = "%s s"

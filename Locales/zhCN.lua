@@ -51,3 +51,10 @@ L["TT_DE_ALWAYS"] = "默认只在会附魔的角色上显示分解结果。"
 L["TT_DE_PRICE"] = "安装了 Auctionator 时，分解该物品所得的平均拍卖价值。"
 L["TT_DE_SOURCES"] = "在尘、精华和碎片上：哪些品质和等级的物品分解会得到它们。"
 L["TT_GATHER_ENABLE"] = "鼠标指向矿脉或草药时：可能获得的物品及各自几率。安装 GatherRadar 后支持所有游戏语言；否则仅限英文。"
+
+-- Barra de lanzamiento (Core/CastBar.lua)
+L["CASTBAR_HEADER"] = "施法条"
+L["CAST_TIME"] = "在施法条上显示制作时间"
+L["TT_CAST_TIME"] = "制作时：在施法条上方显示当前物品的剩余时间和制作时长；使用“全部制作”时显示剩余总时间。"
+L["CAST_TOTAL"] = "总计：%s（剩余 %d）"
+L["SECONDS"] = "%s秒"
